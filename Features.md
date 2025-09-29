@@ -1,6 +1,6 @@
 If you ever want to disable any feature create a file named `stfu-disable.txt` in your config directory.
 In here you can write one (part of a) mixin class name per line that will be disabled.
-These can be any of the following, the start of it (eg. "rendering") or a child (eg. RemoveOverlay.MouseMixin).
+These can be any of the following, a part of it (eg. "chat") or a child (eg. RemoveOverlay.MouseMixin).
 
 ## chat.CommandLengthLimit
 Allows entering commands through chat that are longer than 256 characters.
@@ -53,7 +53,5 @@ Gets rid of the flicker at the last 10 seconds of night vision if `Night Vision 
 Disables telemetry.
 ## RemoveWidgetFade
 Gets rid of the 2 second fade in of all buttons when opening the title screen if using `Disable Loading Widget Fade`.
-## ThreadExecutorMixin
-Fixes a bug causing CPU usage to be too high.
 ## Tooltips
 Automatically wraps lines and makes sure tooltips are actually on your screen.
