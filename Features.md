@@ -44,7 +44,7 @@ Changes the default LAN port to 25565 so you don't need to specify it when conne
 ## DefaultSettings
 Changes some default settings to disable accessibility onboarding (PRESS ENTER TO ENABLE THE NARRATOR), the multiplayer warning, the tutorial, realms notifications and enables the operator items tab by default.
 ## DisableLoadingTerrain
-When `Disable Loading Terrain Screen` is used 
+When `Disable Loading Terrain Screen` is used, disable the loading terrain and reconfiguring screens.
 ## DisableWorldAdvice
 Disables the experimental features warning screen when loading a world if `Disable Custom World Advice` is on.
 ## NoNightVisionFlicker
