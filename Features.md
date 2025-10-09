@@ -2,6 +2,9 @@ If you ever want to disable any feature create a file named `stfu-disable.txt` i
 In here you can write one (part of a) mixin class name per line that will be disabled.
 These can be any of the following, a part of it (eg. "chat") or a child (eg. RemoveOverlay.MouseMixin).
 
+## chat.ImprovedCommandSuggestions
+Makes Minecraft check if command arguments contain what you are typing instead of only checking if it starts with it.
+Additionally it also shows arguments that don't start with minecraft: or the mod id.
 ## chat.CommandLengthLimit
 Allows entering commands through chat that are longer than 256 characters.
 ###### Does not work for normal chat messages as that would kick you.
@@ -13,6 +16,8 @@ Removes chat messages for the `Announce Advancements` and `Admin Chat` options.
 Allows configuring the chat length with the `Max Chat History` option.
 ## chat.RemoveUnsignedIcon
 Removes the warning next to unsigned chat messages.
+## DisableWorldAdvice
+Disables the experimental features warning screen when loading a world if `Disable Custom World Advice` is on.
 ## keybinds.MultipleBindingsPerKey
 Allows mapping multiple keybinds to one key.
 ## keybinds.MultipleBindingsPerKey.NoReusedModifierKeyWarning
@@ -39,14 +44,18 @@ Changes thread priorities (`Render Thread Priority`, `Worker Thread Priority` an
 ###### More ≠ always better
 ## AllowScreensInPortals
 Allows opening screens like your inventory in portals.
+## CombineBars
+Combines the Jump, xp and locator bar when `Combine Bars` is active.
 ## DefaultLANPort
 Changes the default LAN port to 25565 so you don't need to specify it when connecting via the IP.
 ## DefaultSettings
 Changes some default settings to disable accessibility onboarding (PRESS ENTER TO ENABLE THE NARRATOR), the multiplayer warning, the tutorial, realms notifications and enables the operator items tab by default.
 ## DisableLoadingTerrain
 When `Disable Loading Terrain Screen` is used, disable the loading terrain and reconfiguring screens.
-## DisableWorldAdvice
-Disables the experimental features warning screen when loading a world if `Disable Custom World Advice` is on.
+## DisablePackVersionMismatchScreen
+Does exactly what it says.
+## FixInventoryTabSwitching
+Makes inventory tab switching use mouseClicked instead of mouseReleased. IYKYK
 ## NoNightVisionFlicker
 Gets rid of the flicker at the last 10 seconds of night vision if `Night Vision Flicker` is off.
 ## NoTelemetry
@@ -55,3 +64,5 @@ Disables telemetry.
 Gets rid of the 2 second fade in of all buttons when opening the title screen if using `Disable Loading Widget Fade`.
 ## Tooltips
 Automatically wraps lines and makes sure tooltips are actually on your screen.
+## UnPinResourcePacks
+Allow changing server resource pack priorities.
