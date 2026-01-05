@@ -37,6 +37,8 @@ Disables textures (mostly blocks) animating when `Animate Textures` is false.
 Disables the "Chat messages can't be verified" toast, the advancement ones when `Advancements Toasts` is disabled and the recipe toast when `Recipe Toasts` is off.
 ## rendering.DisableWeather
 Disable rain and snow rendering and sounds when `Render Weather` is disabled.
+## rendering.FixTitleSize
+Makes the title or subtitle smaller if it doesn't fit on the screen.
 ## rendering.ParticleCulling
 Stops rendering particles you can't see.
 ## ThreadPriorities
@@ -50,6 +52,8 @@ Combines the Jump, xp and locator bar when `Combine Bars` is active.
 Changes the default LAN port to 25565 so you don't need to specify it when connecting via the IP.
 ## DefaultSettings
 Changes some default settings to disable accessibility onboarding (PRESS ENTER TO ENABLE THE NARRATOR), the multiplayer warning, the tutorial, realms notifications and enables the operator items tab by default.
+## DeleteToTrash
+Moves worlds to trash instead of permanently deleting them if `Delete Worlds To Trash` is on.
 ## DisableLoadingTerrain
 When `Disable Loading Terrain Screen` is used, disable the loading terrain and reconfiguring screens.
 ## DisablePackVersionMismatchScreen
