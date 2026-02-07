@@ -16,6 +16,8 @@ Removes chat messages for the `Announce Advancements` and `Admin Chat` options.
 Allows configuring the chat length with the `Max Chat History` option.
 ## chat.RemoveUnsignedIcon
 Removes the warning next to unsigned chat messages.
+## DeleteToTrash
+Adds a setting to try moving worlds to trash instead of deleting them.
 ## DisableWorldAdvice
 Disables the experimental features warning screen when loading a world if `Disable Custom World Advice` is on.
 ## keybinds.MultipleBindingsPerKey
@@ -44,6 +46,8 @@ Stops rendering particles you can't see.
 ## ThreadPriorities
 Changes thread priorities (`Render Thread Priority`, `Worker Thread Priority` and `Server Thread Priority`)
 ###### More ≠ always better
+## UnfocusedVolumeReducer
+Adds a setting to reduce the game volume when the window isn't focused.
 ## AllowScreensInPortals
 Allows opening screens like your inventory in portals.
 ## CombineBars
@@ -52,8 +56,6 @@ Combines the Jump, xp and locator bar when `Combine Bars` is active.
 Changes the default LAN port to 25565 so you don't need to specify it when connecting via the IP.
 ## DefaultSettings
 Changes some default settings to disable accessibility onboarding (PRESS ENTER TO ENABLE THE NARRATOR), the multiplayer warning, the tutorial, realms notifications and enables the operator items tab by default.
-## DeleteToTrash
-Moves worlds to trash instead of permanently deleting them if `Delete Worlds To Trash` is on.
 ## DisableLoadingTerrain
 When `Disable Loading Terrain Screen` is used, disable the loading terrain and reconfiguring screens.
 ## DisablePackVersionMismatchScreen
@@ -64,6 +66,8 @@ Makes inventory tab switching use mouseClicked instead of mouseReleased. IYKYK
 Gets rid of the flicker at the last 10 seconds of night vision if `Night Vision Flicker` is off.
 ## NoTelemetry
 Disables telemetry.
+## PauseMusic
+Prevent minecraft from resuming music when you close a screen when music is paused.
 ## RemoveWidgetFade
 Gets rid of the 2 second fade in of all buttons when opening the title screen if using `Disable Loading Widget Fade`.
 ## Tooltips
