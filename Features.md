@@ -62,6 +62,8 @@ When `Disable Loading Terrain Screen` is used, disable the loading terrain and r
 Does exactly what it says.
 ## FixInventoryTabSwitching
 Makes inventory tab switching use mouseClicked instead of mouseReleased. IYKYK
+## NoNarratorError
+Suppresses the huge error when Minecraft can't load the narrator
 ## NoNightVisionFlicker
 Gets rid of the flicker at the last 10 seconds of night vision if `Night Vision Flicker` is off.
 ## NoTelemetry
