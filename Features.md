@@ -39,6 +39,8 @@ Disables textures (mostly blocks) animating when `Animate Textures` is false.
 Disables the "Chat messages can't be verified" toast, the advancement ones when `Advancements Toasts` is disabled and the recipe toast when `Recipe Toasts` is off.
 ## rendering.DisableWeather
 Disable rain and snow rendering and sounds when `Render Weather` is disabled.
+## rendering.DisableWeatherEffects
+Disable rain and snow particles and sounds when `Render Weather` is disabled on 26.3+.
 ## rendering.FixTitleSize
 Makes the title or subtitle smaller if it doesn't fit on the screen.
 ## rendering.ParticleCulling
